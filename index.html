@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#eee7df">
+  <title>早餐桌 · 个人作品集</title>
+  <link rel="icon" href="assets/scene/hd/slice.webp" type="image/webp">
+  <link rel="stylesheet" href="styles/site.css">
+  <link rel="stylesheet" href="styles/experiences.css">
+</head>
+<body>
+  <main id="home">
+    <header class="mast"><div class="brand"><span class="brand-mark" aria-hidden="true">☼</span><span id="brand"></span></div>
+      <button class="menu-toggle" id="guideOpen"><span class="lines" aria-hidden="true"></span> 桌面指南</button></header>
+    <h1 class="sr" id="site-title">早餐桌个人作品集</h1>
+    <section class="stage" id="stage" aria-label="早餐桌互动场景" data-state="idle">
+      <img class="scene-base" id="sceneBase" alt="" draggable="false">
+      <div id="pieces"></div>
+      <button id="basket" class="spot" data-tip="贝果篮 · 创作收藏" aria-label="打开贝果篮"></button>
+      <button id="profile" class="spot" data-tip="早餐小票 · 关于我" aria-label="展开早餐小票"></button>
+      <button id="butter" class="spot" data-tip="融化黄油 · 联系我" aria-label="融化黄油，查看联系方式"></button>
+      <button id="oven" class="spot" data-tip="把吐司放进这里" aria-label="吐司机"></button>
+      <button id="loaded" hidden><img alt="" draggable="false"></button>
+      <img id="front" class="scene-base" alt="" draggable="false">
+      <img id="lever" class="machine-layer" alt="">
+      <div class="slot-halo" aria-hidden="true"></div>
+    </section>
+    <footer class="desk-footer"><span id="status" role="status">拖一片吐司到面包机，烤出一本作品集。</span><button id="restore" hidden>放回桌面</button></footer>
+    <nav class="mobile-menu" aria-label="桌上入口"></nav>
+  </main>
+  <dialog id="panel" aria-labelledby="panel-title">
+    <div class="shell"><button id="panelBack" class="bread-control back" aria-label="返回贝果篮" hidden></button>
+    <button id="panelClose" class="bread-control close" aria-label="返回早餐桌"></button>
+    <h2 id="panel-title" class="sr"></h2><section id="view"></section></div>
+  </dialog>
+  <dialog id="lightbox" aria-labelledby="light-title"><button class="bread-control close" aria-label="关闭大图"></button><figure><img id="fullPhoto" alt=""><figcaption id="light-title"></figcaption></figure></dialog>
+  <noscript>请启用 JavaScript，以浏览桌上的作品。</noscript>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
